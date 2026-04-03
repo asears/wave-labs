@@ -1,0 +1,713 @@
+/* 1950s BELL SYSTEM TECHNICAL JOURNAL - PRINT STYLING */
+/* Vintage Typography, Sepia Aging Effects, Period Aesthetics */
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+/* ============================================================================
+   PAGE & DOCUMENT SETUP
+   ============================================================================ */
+
+@page {
+  size: 8.5in 11in;
+  margin: 0.75in 0.75in 0.75in 0.75in;
+  
+  /* Bleed (for professional printing) */
+  marks: crop cross;
+  
+  /* Alternating page margins for binding */
+  @bottom-left {
+    content: "Bell System Technical Journal — Vol. 47, No. 3";
+    font-size: 8pt;
+    font-family: 'IBM Plex Mono', monospace;
+    color: #8B7355;
+  }
+  
+  @bottom-right {
+    content: "March 1954 (Speculative Edition)";
+    font-size: 8pt;
+    font-family: 'IBM Plex Mono', monospace;
+    color: #8B7355;
+  }
+  
+  @top-center {
+    content: string(page-title);
+    font-size: 9pt;
+    font-family: 'Crimson Text', serif;
+    color: #6B5344;
+  }
+}
+
+/* Right-page (recto) binding margin adjustment */
+@page:right {
+  margin-left: 1in;
+  margin-right: 0.75in;
+}
+
+/* Left-page (verso) binding margin adjustment */
+@page:left {
+  margin-left: 0.75in;
+  margin-right: 1in;
+}
+
+/* ============================================================================
+   BASE TYPOGRAPHY & AGED PAPER EFFECT
+   ============================================================================ */
+
+body {
+  font-family: 'Crimson Text', Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #3E2723;
+  
+  /* Sepia-toned aged paper base */
+  background: linear-gradient(
+    135deg,
+    #F5EFE7 0%,
+    #E8DECC 25%,
+    #F0E6D8 50%,
+    #E8DECC 75%,
+    #F5EFE7 100%
+  );
+  
+  /* Subtle paper texture overlay via repeated pattern */
+  background-attachment: fixed;
+  
+  /* Vintage noise/grain (CSS filter simulation) */
+  filter: sepia(0.08) contrast(1.05) brightness(1.02);
+  
+  /* Cream/ivory color cast */
+  color: #2C2C2C;
+  letter-spacing: 0.02em;
+  
+  /* Prevent modern text rendering artifacts */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Aged paper texture simulation via patterned background */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 1px,
+      rgba(139, 115, 85, 0.03) 1px,
+      rgba(139, 115, 85, 0.03) 2px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 1px,
+      rgba(139, 115, 85, 0.02) 1px,
+      rgba(139, 115, 85, 0.02) 2px
+    );
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* ============================================================================
+   TYPOGRAPHY HIERARCHY: PERIOD-APPROPRIATE STYLING
+   ============================================================================ */
+
+/* Main title / Header 1 */
+h1 {
+  font-family: 'Jost', 'Franklin Gothic', sans-serif;
+  font-size: 28pt;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1A1A1A;
+  margin-top: 0;
+  margin-bottom: 0.5in;
+  letter-spacing: 0.08em; /* Wide tracking for 1950s aesthetic */
+  
+  /* Typewriter-style shadow for vintage effect */
+  text-shadow: 
+    -0.5px -0.5px 0 rgba(0,0,0,0.1),
+    1px 1px 0 rgba(0,0,0,0.05);
+  
+  /* Avoid orphans/widows */
+  orphans: 3;
+  widows: 3;
+}
+
+/* Subheading / Header 2 */
+h2 {
+  font-family: 'Crimson Text', serif;
+  font-size: 16pt;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #3E2723;
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+  letter-spacing: 0.05em;
+  
+  /* Small capital styling for period authenticity */
+  font-variant: small-caps;
+  text-transform: uppercase;
+  
+  page-break-after: avoid;
+  orphans: 2;
+  widows: 2;
+}
+
+/* Section subheading / Header 3 */
+h3 {
+  font-family: 'Crimson Text', serif;
+  font-size: 13pt;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #4E342E;
+  margin-top: 0.8em;
+  margin-bottom: 0.3em;
+  letter-spacing: 0.04em;
+  
+  page-break-after: avoid;
+}
+
+/* Subsubheading / Header 4 */
+h4 {
+  font-family: 'Crimson Text', serif;
+  font-size: 11pt;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #5D4037;
+  margin-top: 0.6em;
+  margin-bottom: 0.2em;
+  letter-spacing: 0.03em;
+  
+  text-transform: uppercase;
+  font-size: 10pt;
+  
+  page-break-after: avoid;
+}
+
+/* Paragraph text */
+p {
+  margin-bottom: 0.8em;
+  text-align: justify;
+  
+  /* Orphan/widow control */
+  orphans: 3;
+  widows: 3;
+  
+  /* Prevent excessive hyphens */
+  hyphenate-limit-chars: 50 3 3;
+}
+
+/* Drop caps on first paragraph of section */
+p.drop-cap::first-letter {
+  font-size: 2.8em;
+  font-weight: 700;
+  line-height: 0.8;
+  float: left;
+  margin-right: 0.08em;
+  color: #6B5344;
+  font-family: 'Crimson Text', serif;
+}
+
+/* ============================================================================
+   FOREWORD & SPECIAL SECTIONS
+   ============================================================================ */
+
+.foreword, .introduction {
+  margin-left: 0.5in;
+  margin-right: 0.5in;
+  font-size: 10.5pt;
+  line-height: 1.4;
+  color: #4E342E;
+  
+  /* Italicized for distinction */
+  font-style: italic;
+  
+  /* Subtle background tint */
+  background-color: rgba(139, 115, 85, 0.04);
+  padding: 0.4in;
+  border-left: 3pt solid #8B7355;
+  
+  page-break-inside: avoid;
+}
+
+/* ============================================================================
+   LISTS & TABLES: PERIOD-APPROPRIATE LAYOUT
+   ============================================================================ */
+
+/* Ordered & unordered lists */
+ol, ul {
+  margin-left: 0.5in;
+  margin-bottom: 0.8em;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
+
+/* Definition lists (for key/value pairs) */
+dl {
+  margin-left: 0.5in;
+  margin-bottom: 0.8em;
+}
+
+dt {
+  font-weight: 700;
+  margin-top: 0.4em;
+  margin-bottom: 0.1em;
+}
+
+dd {
+  margin-left: 2em;
+  margin-bottom: 0.4em;
+  color: #5D4037;
+}
+
+/* ============================================================================
+   TABLES: TECHNICAL DATA WITH 1950s STYLING
+   ============================================================================ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 10pt;
+  font-family: 'IBM Plex Mono', monospace;
+  
+  /* Halftone dot pattern for vintage reproduction effect */
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 8px,
+      rgba(139, 115, 85, 0.02) 8px,
+      rgba(139, 115, 85, 0.02) 10px
+    );
+  
+  page-break-inside: avoid;
+}
+
+table thead {
+  background-color: #8B7355;
+  color: #F5EFE7;
+}
+
+table th {
+  padding: 0.3em 0.4em;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2pt solid #6B5344;
+  letter-spacing: 0.05em;
+  font-size: 9pt;
+}
+
+table td {
+  padding: 0.25em 0.4em;
+  border-bottom: 1pt solid #D7CCC8;
+  color: #3E2723;
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: rgba(139, 115, 85, 0.05);
+}
+
+table tbody tr:nth-child(even) {
+  background-color: transparent;
+}
+
+/* Horizontal rules between table sections */
+table tbody + tbody {
+  border-top: 2pt solid #6B5344;
+}
+
+/* ============================================================================
+   CODE & TECHNICAL CONTENT: TYPEWRITER STYLE
+   ============================================================================ */
+
+code, pre {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  font-size: 9pt;
+  color: #4E342E;
+  
+  /* Darkened for readability */
+  background-color: rgba(139, 115, 85, 0.08);
+  border-left: 2pt solid #8B7355;
+}
+
+code {
+  padding: 0.15em 0.3em;
+  letter-spacing: 0.01em;
+}
+
+pre {
+  padding: 0.5em 0.6em;
+  margin: 0.8em 0;
+  overflow-x: auto;
+  line-height: 1.3;
+  
+  page-break-inside: avoid;
+  
+  /* Monospace justification */
+  text-align: left;
+}
+
+/* ASCII art / diagrams in code blocks */
+pre.diagram {
+  font-size: 8.5pt;
+  background-color: rgba(139, 115, 85, 0.06);
+  border: 1pt solid #D7CCC8;
+  padding: 0.5em;
+}
+
+/* ============================================================================
+   BLOCKQUOTE & EMPHASIS
+   ============================================================================ */
+
+blockquote {
+  margin-left: 0.5in;
+  margin-right: 0.5in;
+  padding-left: 0.4in;
+  border-left: 2pt solid #8B7355;
+  font-style: italic;
+  color: #5D4037;
+  font-size: 10.5pt;
+  line-height: 1.5;
+}
+
+/* Strong emphasis */
+strong, b {
+  font-weight: 700;
+  color: #2C2C2C;
+}
+
+/* Emphasis */
+em, i {
+  font-style: italic;
+  color: #4E342E;
+}
+
+/* Underline for publication/journal names */
+u {
+  text-decoration: underline;
+  text-decoration-color: #8B7355;
+  text-decoration-thickness: 1pt;
+  text-underline-offset: 0.1em;
+}
+
+/* ============================================================================
+   SECTION BREAKS & PAGE CONTROL
+   ============================================================================ */
+
+hr {
+  border: none;
+  height: 1pt;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #8B7355,
+    transparent
+  );
+  margin: 1.5em 0.5in;
+  page-break-after: avoid;
+}
+
+.page-break {
+  page-break-after: always;
+}
+
+.page-break-before {
+  page-break-before: always;
+}
+
+.avoid-break {
+  page-break-inside: avoid;
+}
+
+/* ============================================================================
+   SPECIAL ELEMENTS: FOREWORD, FOOTNOTES, MARGINALIA
+   ============================================================================ */
+
+.section-header {
+  margin-top: 1.5em;
+  margin-bottom: 1em;
+  page-break-after: avoid;
+  
+  font-size: 13pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #2C2C2C;
+  
+  /* Underline with vintage styling */
+  border-bottom: 2pt solid #8B7355;
+  padding-bottom: 0.3em;
+}
+
+.subsection-header {
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+  page-break-after: avoid;
+  
+  font-size: 11pt;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #4E342E;
+}
+
+/* Footnotes & references */
+.footnote {
+  font-size: 9pt;
+  line-height: 1.3;
+  color: #6B5344;
+  border-top: 1pt solid #D7CCC8;
+  margin-top: 1em;
+  padding-top: 0.5em;
+}
+
+.footnote-ref {
+  vertical-align: super;
+  font-size: 8pt;
+  color: #8B7355;
+  font-weight: 700;
+}
+
+/* References section */
+.references {
+  page-break-before: always;
+}
+
+.references h2 {
+  margin-bottom: 1em;
+}
+
+.reference {
+  margin-left: 1.5em;
+  text-indent: -1.5em;
+  margin-bottom: 0.4em;
+  font-size: 10pt;
+  line-height: 1.4;
+}
+
+/* ============================================================================
+   BIOGRAPHICAL & BYLINE SECTIONS
+   ============================================================================ */
+
+.byline {
+  text-align: center;
+  margin-bottom: 1.5em;
+  font-size: 10pt;
+  color: #5D4037;
+  font-style: italic;
+}
+
+.author-bio {
+  margin-left: 1em;
+  margin-right: 1em;
+  margin-top: 1em;
+  padding: 0.5em;
+  background-color: rgba(139, 115, 85, 0.03);
+  border-left: 2pt solid #8B7355;
+  font-size: 9.5pt;
+  line-height: 1.4;
+  color: #4E342E;
+  
+  page-break-inside: avoid;
+}
+
+/* ============================================================================
+   HALFTONE DOT PATTERN: VINTAGE PRINTING EFFECT
+   ============================================================================ */
+
+.halftone {
+  background-image: 
+    radial-gradient(circle, #8B7355 0%, #8B7355 60%, transparent 80%);
+  background-size: 2px 2px;
+  background-position: 0 0;
+  
+  opacity: 0.15;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Applied to certain sections for visual interest */
+.paper-vintage {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    #F5EFE7 0%,
+    #E8DECC 50%,
+    #F0E6D8 100%
+  );
+}
+
+/* ============================================================================
+   PRINT-SPECIFIC RULES
+   ============================================================================ */
+
+/* Prevent printing of interactive elements */
+@media print {
+  .no-print {
+    display: none;
+  }
+  
+  /* Links should not show in print */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  /* Ensure tables don't break awkwardly */
+  tr {
+    page-break-inside: avoid;
+  }
+  
+  /* Prevent orphans/widows across page breaks */
+  p {
+    orphans: 4;
+    widows: 4;
+  }
+  
+  /* Shadow treatment removal for print */
+  h1 {
+    text-shadow: none;
+  }
+}
+
+/* ============================================================================
+   AGING EFFECTS & PAPER WEAR SIMULATION
+   ============================================================================ */
+
+.aged-paper {
+  position: relative;
+  
+  /* Coffee stain / wear marks (subtle) */
+  background-image: 
+    radial-gradient(
+      ellipse at 15% 75%, 
+      rgba(139, 115, 85, 0.08) 0%, 
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 85% 20%, 
+      rgba(139, 115, 85, 0.06) 0%, 
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 50% 50%, 
+      rgba(139, 115, 85, 0.04) 0%, 
+      transparent 50%
+    );
+}
+
+/* Page corner dog-ear effect */
+.dog-ear::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(
+    135deg,
+    #D7CCC8 0%,
+    transparent 70%
+  );
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+/* Ink bleed / print artifact simulation */
+.ink-bleed {
+  filter: blur(0.3px);
+  opacity: 0.95;
+}
+
+/* ============================================================================
+   RESPONSIVE & SPECIAL LAYOUT ADJUSTMENTS
+   ============================================================================ */
+
+/* Cover page styling */
+.cover-page {
+  page-break-after: always;
+  text-align: center;
+  margin-top: 2in;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 8in;
+}
+
+.cover-page h1 {
+  font-size: 36pt;
+  margin-bottom: 0.5in;
+  letter-spacing: 0.1em;
+}
+
+.cover-page .subtitle {
+  font-size: 14pt;
+  color: #6B5344;
+  margin-bottom: 1.5in;
+  letter-spacing: 0.04em;
+}
+
+.cover-page .publication-info {
+  font-size: 11pt;
+  color: #5D4037;
+  line-height: 1.8;
+  margin-top: 2in;
+}
+
+/* Table of contents */
+.toc {
+  page-break-after: always;
+}
+
+.toc ul {
+  list-style: none;
+  margin-left: 0;
+}
+
+.toc li {
+  margin-bottom: 0.5em;
+  padding-left: 1em;
+  text-indent: -1em;
+  line-height: 1.5;
+}
+
+.toc a {
+  text-decoration: none;
+  color: #3E2723;
+  border-bottom: dotted 1pt #D7CCC8;
+}
+
+/* ============================================================================
+   FINAL TOUCHES: DECORATIVE BORDERS & FLOURISHES
+   ============================================================================ */
+
+.ornament {
+  text-align: center;
+  margin: 1em 0;
+  font-size: 16pt;
+  color: #8B7355;
+  opacity: 0.6;
+}
+
+/* Classic separation line */
+.divider {
+  border-top: 3pt double #8B7355;
+  margin: 1.5em 0;
+  padding: 0;
+}
+
+/* Smart hanging punctuation for justified text */
+.hanging-punctuation {
+  hanging-punctuation: first allow-end;
+}

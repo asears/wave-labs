@@ -1,0 +1,310 @@
+---
+# CONTAINER FACTORY JOURNAL - PUBLICATION METADATA
+# 1950s Bell System Technical Journal (Speculative)
+
+publication:
+  title: "Autonomous Modular Construction Systems: A Vision for On-Demand Housing Assembly"
+  subtitle: "Bell System Technical Journal — Volume 47, Number 3"
+  issue_date: "March 1954"
+  edition: "Speculative (Retrospective from 2026)"
+  issn: "0005-8580"
+  
+project:
+  name: "BSTJ Archive Project — Container Factory Journal"
+  created_date: "2026-01-15"
+  version: "1.0"
+  
+authors:
+  - name: "Dr. James H. Westwood"
+    affiliation: "XYZ Research Institute"
+    bio: "Mechanical engineer with 15 years of industrial automation expertise"
+  - name: "Margaret Chen"
+    affiliation: "XYZ Research Institute, formerly Xerox Corporation"
+    bio: "Quality systems specialist and statistical control expert"
+  - name: "Dr. Richard L. Palmer"
+    affiliation: "XYZ Research Institute"
+    bio: "Systems integration and modular architecture researcher"
+
+# ============================================================================
+# PRINT PRODUCTION SPECIFICATIONS
+# ============================================================================
+
+print_specs:
+  format: "8.5 x 11 inches"
+  orientation: "Portrait"
+  
+  paper:
+    stock: "60 lb text (book weight)"
+    color: "Ivory/Cream (#F5EFE7)"
+    finish: "Smooth, uncoated (authentic 1950s feel)"
+    archival_quality: true
+    
+  resolution:
+    target_dpi: 300
+    screen_dpi: 72
+    raster_dpi: 300
+    
+  color_space:
+    mode: "CMYK"
+    profile: "USWebCoatedSWOP"
+    grayscale_black: "Registration Black (K=100%)"
+    spot_colors:
+      brown_accent: "C:25 M:35 Y:45 K:15"  # #8B7355
+      text_brown: "C:15 M:20 Y:25 K:60"   # #2C2C2C
+      
+  margins:
+    top: "0.75 in"
+    bottom: "0.75 in"
+    left: "0.75 in"
+    right: "0.75 in"
+    binding_offset: "0.125 in (left side)"
+    
+  bleeds:
+    all_sides: "0.125 in"
+    safety_margin: "0.25 in"
+    
+  typography:
+    body_font: "Crimson Text"
+    body_size: "11 pt"
+    body_leading: "1.45x (16 pt)"
+    body_color: "#2C2C2C"
+    
+    heading_font: "Jost (or Franklin Gothic)"
+    heading_sizes:
+      h1: "28 pt"
+      h2: "16 pt"
+      h3: "13 pt"
+      h4: "11 pt"
+    heading_color: "#1A1A1A"
+    
+    accent_color: "#8B7355"
+    monospace_font: "IBM Plex Mono"
+    monospace_size: "9 pt"
+    
+    letter_spacing:
+      headings: "0.08em (wide tracking for 1950s feel)"
+      body: "0.02em"
+      subheadings: "0.04em"
+      
+    line_height:
+      body: "1.50 (16 pt for 11 pt font)"
+      headings: "1.2–1.4x"
+      code: "1.3x"
+
+  binding:
+    type: "Side-stitch or perfect-bound"
+    spine_width: "0.125 in"
+    coverage: "Full color cover wrap (if double-sided)"
+    
+  page_count: "24–32 pages"
+
+# ============================================================================
+# DOCUMENT STRUCTURE
+# ============================================================================
+
+document_structure:
+  front_matter:
+    - cover: "Title page with vintage 1950s styling"
+    - publication_info: "ISSN, volume/issue, editors, copyright"
+    - table_of_contents: "List of sections with page numbers"
+    
+  main_content:
+    - foreword: "Editorial board introduction"
+    - section_1: "Introduction & Motivation (2 pages)"
+    - section_2: "System Architecture (3 pages)"
+    - section_3: "Operational Procedures (2 pages)"
+    - section_4: "Technical Specifications (2 pages)"
+    - section_5: "Economic Analysis (2 pages)"
+    - section_6: "Scalability & Deployment Strategy (2 pages)"
+    - section_7: "Case Study: Pilot Deployment (1 page)"
+    - section_8: "Future Directions & Research Needs (2 pages)"
+    - conclusion: "Summary & implications (1 page)"
+    
+  illustrations:
+    - figure_1: "Container Factory — Plan View (full-page)"
+    - figure_2: "Robotic Arm Assembly Sequence (full-page)"
+    - figure_3: "Wall Cross-Section — Integrated Systems (full-page)"
+    
+  back_matter:
+    - references: "Complete bibliography"
+    - biographical_notes: "Author biographies"
+    - publication_notes: "Print specifications & technical notes"
+    
+# ============================================================================
+# DESIGN ELEMENTS: 1950s AESTHETICS
+# ============================================================================
+
+design:
+  aging_effects:
+    sepia_tone: "sepia(0.08)"
+    contrast_boost: "contrast(1.05)"
+    brightness: "brightness(1.02)"
+    paper_texture: "subtle halftone dot pattern (2px spacing)"
+    
+  period_details:
+    page_headers: "Bell System Technical Journal header (each page)"
+    page_footers: "Volume/issue, page number, date"
+    drop_caps: "First letter of major sections"
+    decorative_dividers: "Double-line sections separators"
+    halftone_graphics: "Subtle dot patterns in background of tables"
+    
+  typography_period_marks:
+    - "Wide letter spacing in headings (0.08em)"
+    - "Typewriter-serif fonts (Crimson Text) for body"
+    - "Monospace (IBM Plex Mono) for technical content"
+    - "Small-cap styling on subheadings"
+    - "Justified body text with hyphenation control"
+    
+# ============================================================================
+# ILLUSTRATION SPECIFICATIONS
+# ============================================================================
+
+illustrations:
+  format: "SVG → PDF (scalable, high-quality)"
+  dpi_target: 300
+  color_mode: "CMYK (with RGB export version)"
+  
+  figure_1:
+    title: "Container Factory — Plan View"
+    description: "Top-down architectural perspective showing layout of four stations"
+    dimensions: "Full page (7.5 x 9.5 in content area)"
+    scale: "1 inch = 20 feet (container)"
+    
+  figure_2:
+    title: "Robotic Arm Assembly Sequence"
+    description: "Four-step fastening process with detailed pneumatic workflow"
+    dimensions: "Full page, 4 panels (6 x 6 in each)"
+    
+  figure_3:
+    title: "Wall Section Cross-Section"
+    description: "Vertical cross-section showing integrated electrical/HVAC systems"
+    dimensions: "Full page (7.5 x 9.5 in content area)"
+
+# ============================================================================
+# PRODUCTION WORKFLOW
+# ============================================================================
+
+production_pipeline:
+  step_1: "Markdown conversion (Pandoc)"
+  step_2: "SVG illustration optimization (Inkscape)"
+  step_3: "CSS styling application (Weasyprint)"
+  step_4: "CMYK color conversion (ImageMagick + color profile)"
+  step_5: "PDF generation with proper bleeds/marks"
+  step_6: "Preflight validation (Adobe Preflight or GhostScript)"
+  step_7: "Print-ready final PDF output (PDF/X-1a:2003)"
+  
+  build_command: "./publish_to_print.sh journal_main.md styles-1950s.css illustrations.svg output/"
+
+# ============================================================================
+# QUALITY ASSURANCE
+# ============================================================================
+
+qa_checklist:
+  - "PDF/X-1a:2003 compliance validated"
+  - "CMYK color space verified (no RGB elements)"
+  - "Font embedding confirmed (all fonts subset)"
+  - "Page breaks checked (no orphans/widows)"
+  - "Illustrations at 300 DPI minimum"
+  - "Margins & bleeds correctly configured"
+  - "Binding offset applied to left-hand pages"
+  - "Page size 8.5 x 11 inches confirmed"
+  - "Print marks (crop/registration) present"
+  - "File size <100 MB (optimized for web & print)"
+  - "Hyperlinks removed (print edition)"
+  - "Preview with color-blind simulation (yellow/blue test)"
+
+# ============================================================================
+# DISTRIBUTION & FORMATS
+# ============================================================================
+
+output_formats:
+  print_ready:
+    - "PDF/X-1a:2003 (print shop submission)"
+    - "PDF/A-2b (archival format)"
+    
+  digital:
+    - "PDF (web version, screen-optimized 150 DPI)"
+    - "HTML5 + CSS (responsive web version, with hyperlinks)"
+    - "EPUB 3 (e-reader distribution)"
+    
+  binding_options:
+    - "Side-stitch (8–12 pages typical)"
+    - "Perfect-bound (20+ pages)"
+    - "Wire-o binding (premium edition)"
+    - "Saddle-stitch (if under 32 pages)"
+
+# ============================================================================
+# METADATA & INDEXING
+# ============================================================================
+
+keywords:
+  - "automated construction"
+  - "prefabrication"
+  - "robotics"
+  - "manufacturing systems"
+  - "housing production"
+  - "Bell Laboratories"
+  - "1950s technology"
+  - "pneumatic systems"
+  - "modular architecture"
+  - "quality control"
+
+categories:
+  - "Technology & Engineering"
+  - "Manufacturing"
+  - "Architecture & Construction"
+  - "History of Science & Technology"
+  - "Speculative Design"
+  - "Technical Literature"
+
+# ============================================================================
+# LICENSE & ATTRIBUTION
+# ============================================================================
+
+copyright: "© 2026 BSTJ Archive Project (Speculative Edition)"
+license: "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+original_publisher: "Bell System Technical Journal (1922–present, speculative)"
+
+attribution: |
+  This speculative edition combines historical BSTJ research (1922-1983) 
+  with imaginative extrapolation of 1950s-era manufacturing technology 
+  applied to contemporary construction automation challenges. Content 
+  is inspired by Bell Laboratories' historical publications on automation, 
+  precision manufacturing, and system design principles.
+
+# ============================================================================
+# NOTES FOR PRINT PRODUCTION
+# ============================================================================
+
+production_notes: |
+  1. FONT INSTALLATION: Ensure Crimson Text and IBM Plex Mono are available
+     on production system (Google Fonts recommended)
+  
+  2. COLOR MANAGEMENT: Use calibrated monitor + ICC profile for proofing.
+     Final conversion to CMYK via Ghostscript or dedicated ICC profile.
+  
+  3. SVG HANDLING: Convert SVG illustrations via Inkscape or Affinity Designer
+     to ensure proper CMYK color space and embed fonts.
+  
+  4. BINDING OFFSET: Left margin increased by 0.125" to accommodate side-stitch
+     or perfect-binding spine. Verify with printer's specifications.
+  
+  5. PAPER APPROVAL: Recommend 60-lb text in ivory/cream color. Check with
+     supplier for archival-quality, acid-free stock.
+  
+  6. DOUBLE-SIDED PRINTING: Ensure duplex capability on production printer.
+     Verify paper brightness (90+ ISO) and coating type.
+  
+  7. PREFLIGHT: Run full preflight check via Adobe Preflight or
+     GhostScript (pdfwrite device) before submission to print vendor.
+  
+  8. PROOFING: Request color-accurate PDF proof from printer before
+     full production run. Check margins, bleeds, and color accuracy.
+  
+  9. BINDING: Confirm binding method with printer. Side-stitch 
+     recommended for this page count (approximately 24–32 pages).
+  
+  10. QR CODE (optional): Add QR code on back cover linking to
+      digital version (web/EPUB distribution).
+
+---

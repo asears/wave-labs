@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1600" width="1200" height="1600">
+  <defs>
+    <style type="text/css">
+      <![CDATA[
+        .label { font-family: 'Crimson Text', serif; font-size: 12px; fill: #2C2C2C; }
+        .title { font-family: 'Crimson Text', serif; font-size: 18px; font-weight: bold; fill: #1A1A1A; }
+        .diagram-line { stroke: #3E2723; stroke-width: 1.5px; fill: none; }
+        .diagram-fill { fill: #E8DECC; stroke: #6B5344; stroke-width: 1.5px; }
+        .accent { fill: #8B7355; }
+        .grid-line { stroke: #D7CCC8; stroke-width: 0.5px; stroke-dasharray: 2,2; }
+        .dashed { stroke: #6B5344; stroke-width: 1px; stroke-dasharray: 3,3; }
+        .dimension { font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: #5D4037; }
+        .dimension-line { stroke: #8B7355; stroke-width: 0.8px; }
+        .equipment { fill: #D7CCC8; stroke: #6B5344; stroke-width: 1px; }
+        .robot-arm { fill: #A1887F; stroke: #6B5344; stroke-width: 1.5px; }
+        .material { fill: #F0E6D8; stroke: #8B7355; stroke-width: 1px; }
+      ]]>
+    </style>
+  </defs>
+  
+  <!-- PAGE 1: CONTAINER FACTORY PLAN VIEW -->
+  <g id="page1">
+    <text x="600" y="40" class="title" text-anchor="middle">Container Factory — Plan View</text>
+    <text x="600" y="60" class="label" text-anchor="middle" font-style="italic">40-foot ISO Container, Top-Down Perspective</text>
+    
+    <!-- Container outline -->
+    <rect x="150" y="100" width="900" height="450" class="diagram-line" stroke-width="2"/>
+    
+    <!-- Grid background -->
+    <g id="grid">
+      <line x1="150" y1="125" x2="1050" y2="125" class="grid-line"/>
+      <line x1="150" y1="150" x2="1050" y2="150" class="grid-line"/>
+      <line x1="150" y1="175" x2="1050" y2="175" class="grid-line"/>
+      <line x1="150" y1="200" x2="1050" y2="200" class="grid-line"/>
+      <line x1="150" y1="225" x2="1050" y2="225" class="grid-line"/>
+      <line x1="150" y1="250" x2="1050" y2="250" class="grid-line"/>
+      <line x1="150" y1="275" x2="1050" y2="275" class="grid-line"/>
+      <line x1="150" y1="300" x2="1050" y2="300" class="grid-line"/>
+      <line x1="150" y1="325" x2="1050" y2="325" class="grid-line"/>
+      <line x1="150" y1="350" x2="1050" y2="350" class="grid-line"/>
+      <line x1="150" y1="375" x2="1050" y2="375" class="grid-line"/>
+      <line x1="150" y1="400" x2="1050" y2="400" class="grid-line"/>
+      <line x1="150" y1="425" x2="1050" y2="425" class="grid-line"/>
+      <line x1="150" y1="450" x2="1050" y2="450" class="grid-line"/>
+      <line x1="200" y1="100" x2="200" y2="550" class="grid-line"/>
+      <line x1="250" y1="100" x2="250" y2="550" class="grid-line"/>
+      <line x1="300" y1="100" x2="300" y2="550" class="grid-line"/>
+      <line x1="350" y1="100" x2="350" y2="550" class="grid-line"/>
+      <line x1="400" y1="100" x2="400" y2="550" class="grid-line"/>
+      <line x1="450" y1="100" x2="450" y2="550" class="grid-line"/>
+      <line x1="500" y1="100" x2="500" y2="550" class="grid-line"/>
+      <line x1="550" y1="100" x2="550" y2="550" class="grid-line"/>
+      <line x1="600" y1="100" x2="600" y2="550" class="grid-line"/>
+      <line x1="650" y1="100" x2="650" y2="550" class="grid-line"/>
+      <line x1="700" y1="100" x2="700" y2="550" class="grid-line"/>
+      <line x1="750" y1="100" x2="750" y2="550" class="grid-line"/>
+      <line x1="800" y1="100" x2="800" y2="550" class="grid-line"/>
+      <line x1="850" y1="100" x2="850" y2="550" class="grid-line"/>
+      <line x1="900" y1="100" x2="900" y2="550" class="grid-line"/>
+      <line x1="950" y1="100" x2="950" y2="550" class="grid-line"/>
+      <line x1="1000" y1="100" x2="1000" y2="550" class="grid-line"/>
+    </g>
+    
+    <!-- MATERIAL INPUT ZONE (left) -->
+    <g id="material-zone">
+      <rect x="170" y="120" width="140" height="400" class="material"/>
+      <text x="240" y="235" class="label" text-anchor="middle">MATERIAL</text>
+      <text x="240" y="250" class="label" text-anchor="middle" font-size="10">Lumber</text>
+      <text x="240" y="262" class="label" text-anchor="middle" font-size="10">Drywall</text>
+      <text x="240" y="274" class="label" text-anchor="middle" font-size="10">Hardware</text>
+    </g>
+    
+    <!-- CNC SAW STATION (left-center) -->
+    <g id="saw-station">
+      <rect x="330" y="120" width="110" height="160" class="equipment"/>
+      <circle cx="385" cy="175" r="35" class="robot-arm" fill="none" stroke-width="2"/>
+      <text x="385" y="180" class="label" text-anchor="middle" font-size="11">CNC</text>
+      <text x="385" y="192" class="label" text-anchor="middle" font-size="11">SAW</text>
+      
+      <!-- Arrows indicating material flow -->
+      <path d="M 310 200 L 330 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+      <path d="M 440 200 L 460 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+    </g>
+    
+    <!-- FASTENING STATION (center) -->
+    <g id="fastening-station">
+      <rect x="480" y="120" width="140" height="160" class="equipment"/>
+      <rect x="510" y="145" width="80" height="110" class="robot-arm" fill="none" stroke-width="2"/>
+      <text x="550" y="175" class="label" text-anchor="middle" font-size="11">PNEUMATIC</text>
+      <text x="550" y="190" class="label" text-anchor="middle" font-size="11">FASTENING</text>
+      <text x="550" y="245" class="label" text-anchor="middle" font-size="9">(Nails, Screws)</text>
+      
+      <!-- Material flow arrows -->
+      <path d="M 440 200 L 480 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+      <path d="M 620 200 L 660 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+    </g>
+    
+    <!-- ASSEMBLY STATION (right-center) -->
+    <g id="assembly-station">
+      <rect x="680" y="120" width="150" height="160" class="equipment"/>
+      <rect x="705" y="145" width="100" height="110" class="robot-arm" fill="none" stroke-width="2"/>
+      <text x="755" y="175" class="label" text-anchor="middle" font-size="11">ASSEMBLY</text>
+      <text x="755" y="190" class="label" text-anchor="middle" font-size="11">&amp;</text>
+      <text x="755" y="205" class="label" text-anchor="middle" font-size="11">INTEGRATION</text>
+      
+      <!-- Material flow -->
+      <path d="M 660 200 L 680 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+      <path d="M 830 200 L 870 200" class="diagram-line" marker-end="url(#arrowhead)"/>
+    </g>
+    
+    <!-- INSPECTION ZONE (right) -->
+    <g id="inspection-zone">
+      <rect x="880" y="120" width="150" height="400" class="material"/>
+      <circle cx="955" cy="200" r="15" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+      <circle cx="955" cy="240" r="15" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+      <circle cx="955" cy="280" r="15" fill="none" stroke="#2C2C2C" stroke-width="2"/>
+      <text x="955" y="455" class="label" text-anchor="middle" font-size="11">QUALITY</text>
+      <text x="955" y="470" class="label" text-anchor="middle" font-size="11">INSPECTION</text>
+    </g>
+    
+    <!-- ELECTRICAL/CLIMATE CONTROL (bottom) -->
+    <g id="utilities">
+      <rect x="170" y="540" width="860" height="80" class="diagram-line" stroke="dashed" stroke-width="2"/>
+      <text x="600" y="560" class="label" text-anchor="middle" font-size="10">CONTROL STATION | COMPRESSOR | CLIMATE CONTROL | ELECTRICAL PANEL</text>
+      <text x="600" y="577" class="label" text-anchor="middle" font-size="9">Air Distribution | Power Supply | Monitoring Systems</text>
+    </g>
+    
+    <!-- DIMENSION CALLOUTS -->
+    <g id="dimensions">
+      <line x1="140" y1="100" x2="140" y2="550" class="dimension-line"/>
+      <line x1="130" y1="100" x2="150" y2="100" class="dimension-line"/>
+      <line x1="130" y1="550" x2="150" y2="550" class="dimension-line"/>
+      <text x="110" y="330" class="dimension" text-anchor="end">40 ft</text>
+      
+      <line x1="150" y1="560" x2="1050" y2="560" class="dimension-line"/>
+      <line x1="150" y1="555" x2="150" y2="565" class="dimension-line"/>
+      <line x1="1050" y1="555" x2="1050" y2="565" class="dimension-line"/>
+      <text x="600" y="580" class="dimension" text-anchor="middle">900 units (40 feet)</text>
+    </g>
+    
+    <!-- NOTES -->
+    <g id="notes">
+      <text x="600" y="680" class="label" text-anchor="middle" font-style="italic" font-size="11">Material flow proceeds left to right through four major stations.</text>
+      <text x="600" y="700" class="label" text-anchor="middle" font-style="italic" font-size="10">Each wall section remains within container until inspection clearance.</text>
+    </g>
+    
+    <!-- ARROW MARKERS DEFINITION -->
+    <defs>
+      <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+        <polygon points="0 0, 10 3, 0 6" fill="#6B5344"/>
+      </marker>
+    </defs>
+  </g>
+  
+  <!-- PAGE 2: ROBOTIC ARM ASSEMBLY SEQUENCE -->
+  <g id="page2" transform="translate(0, 650)">
+    <text x="600" y="40" class="title" text-anchor="middle">Fastening Station — Robotic Arm Sequence</text>
+    <text x="600" y="60" class="label" text-anchor="middle" font-style="italic">Four-Step Pneumatic Assembly Process</text>
+    
+    <!-- STEP 1: MATERIAL POSITIONING -->
+    <g id="step1" transform="translate(0, 80)">
+      <text x="150" y="20" class="label" font-weight="bold">Step 1: Material Positioning</text>
+      <rect x="100" y="40" width="200" height="180" class="diagram-fill"/>
+      
+      <!-- Stud representation -->
+      <rect x="130" y="60" width="20" height="160" fill="#D4A574"/>
+      <rect x="200" y="60" width="20" height="160" fill="#D4A574"/>
+      
+      <!-- Robot arm (schematic) -->
+      <g class="robot-arm">
+        <circle cx="250" cy="90" r="8"/>
+        <line x1="250" y1="90" x2="280" y2="110" stroke-width="2"/>
+        <circle cx="280" cy="110" r="6"/>
+      </g>
+      
+      <text x="150" y="240" class="label" text-anchor="middle">Wall frame</text>
+      <text x="150" y="255" class="label" text-anchor="middle">positioned via</text>
+      <text x="150" y="270" class="label" text-anchor="middle">pneumatic lifts</text>
+    </g>
+    
+    <!-- STEP 2: FASTENER PLACEMENT -->
+    <g id="step2" transform="translate(380, 80)">
+      <text x="150" y="20" class="label" font-weight="bold">Step 2: Fastener Placement</text>
+      <rect x="100" y="40" width="200" height="180" class="diagram-fill"/>
+      
+      <!-- Stud representation -->
+      <rect x="130" y="60" width="20" height="160" fill="#D4A574"/>
+      <rect x="200" y="60" width="20" height="160" fill="#D4A574"/>
+      
+      <!-- Pneumatic nail driver -->
+      <g class="robot-arm">
+        <rect x="245" y="85" width="15" height="8" rx="2"/>
+        <line x1="252" y1="93" x2="252" y2="145" stroke-width="2"/>
+        <circle cx="252" cy="150" r="4" fill="#8B7355"/>
+      </g>
+      
+      <text x="150" y="240" class="label" text-anchor="middle">Pneumatic driver</text>
+      <text x="150" y="255" class="label" text-anchor="middle">positions fastener</text>
+      <text x="150" y="270" class="label" text-anchor="middle">at 16" O.C. spacing</text>
+    </g>
+    
+    <!-- STEP 3: FASTENING -->
+    <g id="step3" transform="translate(760, 80)">
+      <text x="150" y="20" class="label" font-weight="bold">Step 3: Fastening Cycle</text>
+      <rect x="100" y="40" width="200" height="180" class="diagram-fill"/>
+      
+      <!-- Stud with fasteners -->
+      <rect x="130" y="60" width="20" height="160" fill="#D4A574"/>
+      <rect x="200" y="60" width="20" height="160" fill="#D4A574"/>
+      
+      <!-- Fasteners marked -->
+      <circle cx="140" cy="100" r="2" fill="#8B7355"/>
+      <circle cx="140" cy="125" r="2" fill="#8B7355"/>
+      <circle cx="140" cy="150" r="2" fill="#8B7355"/>
+      <circle cx="140" cy="175" r="2" fill="#8B7355"/>
+      <circle cx="210" cy="100" r="2" fill="#8B7355"/>
+      <circle cx="210" cy="125" r="2" fill="#8B7355"/>
+      <circle cx="210" cy="150" r="2" fill="#8B7355"/>
+      <circle cx="210" cy="175" r="2" fill="#8B7355"/>
+      
+      <!-- Pneumatic symbol (discharge) -->
+      <path d="M 250 120 Q 270 110 280 120" class="diagram-line" marker-end="url(#arrowhead)"/>
+      
+      <text x="150" y="240" class="label" text-anchor="middle">Pneumatic pressure</text>
+      <text x="150" y="255" class="label" text-anchor="middle">drives fastener to</text>
+      <text x="150" y="270" class="label" text-anchor="middle">preset depth</text>
+    </g>
+    
+    <!-- LEGEND: FASTENER TIMING -->
+    <g id="timing" transform="translate(0, 400)">
+      <text x="150" y="20" class="label" font-weight="bold">Timing Parameters:</text>
+      <text x="170" y="45" class="label" font-size="10">• Fastener placement accuracy: ±5 mm center-to-center</text>
+      <text x="170" y="65" class="label" font-size="10">• Cycle time per fastener: 2–3 seconds</text>
+      <text x="170" y="85" class="label" font-size="10">• Pneumatic pressure: 90–110 PSI (depth control valve)</text>
+      <text x="170" y="105" class="label" font-size="10">• Fastener types: 3.5" screws (wood studs), 2.5" nails (drywall)</text>
+      <text x="170" y="125" class="label" font-size="10">• Quality check: Vision system verifies penetration &amp; alignment</text>
+    </g>
+  </g>
+  
+  <!-- PAGE 3: WALL CROSS-SECTION & INTEGRATION -->
+  <g id="page3" transform="translate(0, 1300)">
+    <text x="600" y="40" class="title" text-anchor="middle">Wall Section Cross-Section — Integrated Systems</text>
+    <text x="600" y="60" class="label" text-anchor="middle" font-style="italic">Typical 2×4 Stud Wall with Electrical/HVAC Integration</text>
+    
+    <!-- CROSS-SECTION VIEW -->
+    <g id="crosssection" transform="translate(100, 90)">
+      <!-- Exterior sheathing -->
+      <rect x="0" y="0" width="800" height="40" fill="#8B7355" stroke="#6B5344" stroke-width="1"/>
+      <text x="400" y="60" class="dimension" text-anchor="middle" font-size="9">1/2" OSB Sheathing</text>
+      
+      <!-- Air gap -->
+      <rect x="0" y="50" width="800" height="30" fill="none" stroke="#D7CCC8" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="400" y="105" class="dimension" text-anchor="middle" font-size="8">Ventilation Gap</text>
+      
+      <!-- Stud framework -->
+      <g id="studs">
+        <rect x="50" y="110" width="30" height="250" fill="#D4A574" stroke="#8B7355" stroke-width="1"/>
+        <rect x="200" y="110" width="30" height="250" fill="#D4A574" stroke="#8B7355" stroke-width="1"/>
+        <rect x="350" y="110" width="30" height="250" fill="#D4A574" stroke="#8B7355" stroke-width="1"/>
+        <rect x="500" y="110" width="30" height="250" fill="#D4A574" stroke="#8B7355" stroke-width="1"/>
+        <rect x="650" y="110" width="30" height="250" fill="#D4A574" stroke="#8B7355" stroke-width="1"/>
+        
+        <text x="400" y="420" class="dimension" text-anchor="middle" font-size="9">2×4 Wood Studs (@ 16" O.C.)</text>
+      </g>
+      
+      <!-- Electrical conduit -->
+      <g id="electrical">
+        <circle cx="115" cy="200" r="4" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+        <circle cx="265" cy="210" r="4" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+        <circle cx="415" cy="195" r="4" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+        <circle cx="565" cy="220" r="4" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+        <circle cx="715" cy="205" r="4" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+        
+        <text x="400" y="450" class="label" text-anchor="middle" font-size="9">
+          <tspan fill="#FF6B35" font-weight="bold">●</tspan> Electrical conduit (½" EMT) pre-positioned
+        </text>
+      </g>
+      
+      <!-- HVAC ductwork -->
+      <g id="hvac">
+        <rect x="75" y="270" width="60" height="40" fill="none" stroke="#4A90E2" stroke-width="2"/>
+        <rect x="225" y="260" width="60" height="40" fill="none" stroke="#4A90E2" stroke-width="2"/>
+        <rect x="375" y="270" width="60" height="40" fill="none" stroke="#4A90E2" stroke-width="2"/>
+        <rect x="525" y="265" width="60" height="40" fill="none" stroke="#4A90E2" stroke-width="2"/>
+        <rect x="675" y="270" width="60" height="40" fill="none" stroke="#4A90E2" stroke-width="2"/>
+        
+        <text x="400" y="470" class="label" text-anchor="middle" font-size="9">
+          <tspan font-weight="bold" fill="#4A90E2">—</tspan> HVAC return ductwork embedded in cavity
+        </text>
+      </g>
+      
+      <!-- Insulation (if specified) -->
+      <g id="insulation" opacity="0.3">
+        <rect x="50" y="110" width="700" height="250" fill="#FFD700"/>
+      </g>
+      
+      <!-- Drywall layer -->
+      <rect x="0" y="380" width="800" height="60" fill="#E8DECC" stroke="#8B7355" stroke-width="1"/>
+      <text x="400" y="460" class="dimension" text-anchor="middle" font-size="9">5/8" Drywall (Factory-Applied Joint Compound)</text>
+      
+      <!-- Interior finish -->
+      <rect x="0" y="460" width="800" height="30" fill="none" stroke="#D7CCC8" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="400" y="520" class="dimension" text-anchor="middle" font-size="8">Paint / Finish (Optional, Applied On-Site)</text>
+    </g>
+  </g>
+</svg>
