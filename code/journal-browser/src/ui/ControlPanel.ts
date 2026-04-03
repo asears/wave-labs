@@ -38,7 +38,7 @@ export class ControlPanel {
       <input id="titleInitial" maxlength="1" value="A" />
 
       <label>Book Preview Path</label>
-      <input id="bookPath" value="/books/container-factory-journal-sample.jpg" />
+      <input id="bookPath" value="/books/container-factory-journal-sample.svg" />
 
       <button id="buildBook">Build print-ready book command</button>
       <pre id="buildCmd"></pre>

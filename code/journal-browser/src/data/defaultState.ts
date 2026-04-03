@@ -8,5 +8,5 @@ export const defaultState: VisualizationState = {
   overlayMode: "aged-paper",
   animatedInitials: true,
   titleInitial: "A",
-  currentBookPath: "/books/container-factory-journal-sample.jpg"
+  currentBookPath: "/books/container-factory-journal-sample.svg"
 };
